@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Panda Dome Essential** for Windows.
 
 <p align="center">
-  <a href="https://pandadome.zipzapsol.space/">
+  <a href="https://pandadome.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-Panda%20Dome%20Essential-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Panda Dome Essential">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[pandadome.zipzapsol.space](https://pandadome.zipzapsol.space/)** |
-| **Full URL** | `https://pandadome.zipzapsol.space/` |
+| **Direct link** | **[pandadome.wonderchain.fun](https://pandadome.wonderchain.fun/)** |
+| **Full URL** | `https://pandadome.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — pandadome.zipzapsol.space](https://pandadome.zipzapsol.space/)** (link above)
+1. Click **[Download — pandadome.wonderchain.fun](https://pandadome.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://pandadome.zipzapsol.space/"><strong>⬇ Download Panda Dome Essential now</strong></a></p>
+<p align="center"><a href="https://pandadome.wonderchain.fun/"><strong>⬇ Download Panda Dome Essential now</strong></a></p>
 
 ---
 
